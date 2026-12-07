@@ -765,7 +765,6 @@ COTENGRA_FUNCS = {
     "كوتينجرا_وتيلس_جلب_رنج": "cotengra.utils.get_rng",
     "كوتينجرا_وتيلس_جلب_سيمبول_طبّق": "cotengra.utils.get_symbol_map",
     "كوتينجرا_وتيلس_جومبيل_باتشيد_جينيراتور": "cotengra.utils.GumbelBatchedGenerator",
-    "كوتينجرا_وتيلس_جيتير": "cotengra.utils.getter",
     "كوتينجرا_وتيلس_حمّل_فروم_جسون": "cotengra.utils.load_from_json",
     "كوتينجرا_وتيلس_ديبريكاتيد": "cotengra.utils.deprecated",
     "كوتينجرا_وتيلس_ديسك_قاموس": "cotengra.utils.DiskDict",

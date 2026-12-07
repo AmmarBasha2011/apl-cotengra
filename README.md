@@ -24,7 +24,7 @@ pip install cotengra
 
 ## الكلمات اللي بتضيفها
 
-**858 عنصراً عربياً** (الدوال: 848، الثوابت: 10).
+**857 عنصراً عربياً** (الدوال: 847، الثوابت: 10).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -784,7 +784,6 @@ pip install cotengra
 | `كوتينجرا_وتيلس_جلب_رنج` | `cotengra.utils.get_rng` | دالة |
 | `كوتينجرا_وتيلس_جلب_سيمبول_طبّق` | `cotengra.utils.get_symbol_map` | دالة |
 | `كوتينجرا_وتيلس_جومبيل_باتشيد_جينيراتور` | `cotengra.utils.GumbelBatchedGenerator` | دالة |
-| `كوتينجرا_وتيلس_جيتير` | `cotengra.utils.getter` | دالة |
 | `كوتينجرا_وتيلس_حمّل_فروم_جسون` | `cotengra.utils.load_from_json` | دالة |
 | `كوتينجرا_وتيلس_ديبريكاتيد` | `cotengra.utils.deprecated` | دالة |
 | `كوتينجرا_وتيلس_ديسك_قاموس` | `cotengra.utils.DiskDict` | دالة |
