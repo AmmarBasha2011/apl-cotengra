@@ -1,20 +1,20 @@
 {
-  "name": "cotengra",
-  "package": "cotengra",
-  "version": "1.0.0",
-  "title": "مكتبة cotengra — مكتبة cotengra للغة APL للغة APL",
-  "description": "مكتبة cotengra للغة APL. كلمات عربية للغة APL تلف حزمة cotengra.",
-  "entry": "cotengra_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cotengra"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cotengra"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cotengra"
+ "name": "cotengra",
+ "package": "cotengra",
+ "version": "1.0.0",
+ "title": "مكتبة cotengra للغة APL",
+ "description": "مكتبة cotengra للغة APL. كلمات عربية للغة APL تلف حزمة cotengra.",
+ "entry": "cotengra_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cotengra"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cotengra"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cotengra"
 }
