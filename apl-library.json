@@ -3,7 +3,7 @@
  "package": "cotengra",
  "version": "1.0.0",
  "title": "مكتبة cotengra للغة APL",
- "description": "مكتبة cotengra للغة APL. كلمات عربية للغة APL تلف حزمة cotengra.",
+ "description": "تحسين أشجار تقليص شبكات التنسور بأسماء عربية: تحليل الأشجار وبناء التقليص.",
  "entry": "cotengra_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
